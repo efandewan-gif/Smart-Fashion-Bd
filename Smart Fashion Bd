@@ -39,7 +39,7 @@ footer{text-align:center;padding:30px;color:var(--mute);border-top:1px solid var
 </style>
 </head>
 <body>
-<header><span class="logo">নকশা</span><button id="cartBtn">🛒 কার্ট (<span id="count">০</span>)</button></header>
+<header><span class="logo">SMART FASHION BD</span><button id="cartBtn">🛒 কার্ট (<span id="count">০</span>)</button></header>
 <section class="hero">
 <h1>উৎসব হোক বা প্রতিদিন, সাজুন নিজের মতো</h1>
 <p>ছেলে ও মেয়েদের পাঞ্জাবি, শার্ট, শাড়ি, কুর্তি ও আরও অনেক কিছু।</p>
@@ -54,7 +54,7 @@ footer{text-align:center;padding:30px;color:var(--mute);border-top:1px solid var
 <dialog id="box"></dialog>
 <script>
 // আপনার WhatsApp নম্বর দিন (দেশের কোডসহ, + ছাড়া)
-const PHONE='8801XXXXXXXXX';
+const PHONE='8801994290278';
 const shapes={
 top:'M35 8L10 22 4 48l14 5 7-14v53h50V39l7 14 14-5-6-26L65 8Q50 20 35 8Z',
 long:'M36 6L14 20 8 62l12 2 8-30-6 62h56l-6-62 8 30 12-2-6-42L64 6Q50 18 36 6Z',
